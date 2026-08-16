@@ -1,0 +1,6 @@
+{
+  "name": "Aura & Co. E-Commerce Storefront",
+  "description": "A modern, premium, responsive e-commerce storefront with product discovery, search, filtering, quick view, cart drawer, wishlist, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
